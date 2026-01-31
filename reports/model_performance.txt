@@ -1,0 +1,33 @@
+Logistic Regression - Accuracy: 0.9250, F1-Score: 0.9009
+              precision    recall  f1-score   support
+
+           0       0.90      0.99      0.94       696
+           1       0.98      0.84      0.90       478
+
+    accuracy                           0.93      1174
+   macro avg       0.94      0.91      0.92      1174
+weighted avg       0.93      0.93      0.92      1174
+
+------------------------------
+Random Forest - Accuracy: 0.9412, F1-Score: 0.9251
+              precision    recall  f1-score   support
+
+           0       0.93      0.98      0.95       696
+           1       0.96      0.89      0.93       478
+
+    accuracy                           0.94      1174
+   macro avg       0.95      0.93      0.94      1174
+weighted avg       0.94      0.94      0.94      1174
+
+------------------------------
+XGBoost - Accuracy: 0.9302, F1-Score: 0.9105
+              precision    recall  f1-score   support
+
+           0       0.92      0.97      0.94       696
+           1       0.95      0.87      0.91       478
+
+    accuracy                           0.93      1174
+   macro avg       0.93      0.92      0.93      1174
+weighted avg       0.93      0.93      0.93      1174
+
+------------------------------
